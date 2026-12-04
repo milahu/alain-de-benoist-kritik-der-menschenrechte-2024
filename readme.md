@@ -1,6 +1,6 @@
 <!-- <h1-author-title-year> -->
 
-# TODO_BOOK_AUTHOR_NAME_YEAR
+# Alain de Benoist - Kritik der Menschenrechte (2024)
 
 <!-- </h1-author-title-year> -->
 
@@ -8,7 +8,7 @@
 
 <!-- <cover-image> -->
 
-![TODO_BOOK_AUTHOR_NAME_YEAR](TODO_BOOK_COVER_IMAGE_PATH)
+![Alain de Benoist - Kritik der Menschenrechte (2024)](OEBPS/images/137.avif)
 
 <!-- </cover-image> -->
 
@@ -16,7 +16,7 @@
 
 <!-- <store-url> -->
 
-TODO_BOOK_STORE_URL
+https://www.amazon.de/dp/3929886839
 
 <!-- </store-url> -->
 
@@ -26,7 +26,42 @@ TODO_BOOK_STORE_URL
 
 <!-- <description> -->
 
-TODO_BOOK_STORE_DESCRIPTION
+Kritik der Menschenrechte: Warum Universalismus und Globalisierung die Freiheit bedrohen
+
+Die Rhetorik der Menschenrechte
+ist im Zeichen von gegenwärtigen Debatten
+um Politische Korrektheit, Genderfragen und Transsexualismus
+sowie um Masseneinwanderung und kulturelle Aneignung
+wieder verstärkt auf dem Vormarsch.
+Doch läßt die Menschenrechtsideologie
+sich mit der kulturellen Vielfalt unter einen Hut bringen,
+oder muß sie sie zerstören?
+
+Alle diese Fragen, mit denen sich der öffentliche Diskurs ausgiebig beschäftigt,
+münden letztlich in eine simple Entscheidung.
+
+Entweder bleibt man dabei, daß die Grundbegriffe der Menschenrechtslehre
+ihrer Entstehungsgeschichte zum Trotz
+wahrhaft universelle Begriffe sind.
+Dies gilt es nun zu beweisen.
+
+Oder aber man gibt den Gedanken der Universalität auf,
+was das gesamte Modell zum Einsturz bringt:
+Wenn der Begriff der Menschenrechte ein rein westlicher ist,
+kann kein Zweifel bestehen,
+daß seine globale Verallgemeinerung eine Einmischung von außen darstellt,
+eine andere Art der Bekehrung und Beherrschung,
+eine Fortsetzung also des kolonialen Syndroms.
+
+- Autor: Alain de Benoist
+- Übersetzer: Silke Lührmann
+- Verlag: JUNGE FREIHEIT Verlag GmbH & Co. KG
+- Veröffentlicht: 2024-05-10
+- Auflage: 1
+- Sprache: Deutsch
+- Seiten: 132
+- ISBN-10: 3929886839
+- ISBN-13: 9783929886832
 
 <!-- </description> -->
 
@@ -52,11 +87,13 @@ TODO_BOOK_TORRENT_MAGNET_LINK
 
 <!-- <mirrors-list> -->
 
-- https://github.com/TODO_REPO_OWNER_USERNAME/TODO_REPO_NAME
-- http://gg6zxtreajiijztyy5g6bt5o6l3qu32nrg7eulyemlhxwwl6enk6ghad.onion/TODO_REPO_OWNER_USERNAME/TODO_REPO_NAME
-- http://git.dkforestseeaaq2dqz2uflmlsybvnq2irzn4ygyvu53oazyorednviid.onion/TODO_REPO_OWNER_USERNAME/TODO_REPO_NAME
-- http://it7otdanqu7ktntxzm427cba6i53w6wlanlh23v5i3siqmos47pzhvyd.onion/TODO_REPO_OWNER_USERNAME/TODO_REPO_NAME
-- http://gdatura24gtdy23lxd7ht3xzx6mi7mdlkabpvuefhrjn4t5jduviw5ad.onion/TODO_REPO_OWNER_USERNAME/TODO_REPO_NAME
+- https://github.com/milahu/alain-de-benoist-kritik-der-menschenrechte-2024
+- https://codeberg.org/milahu/alain-de-benoist-kritik-der-menschenrechte-2024
+- https://git.disroot.org/milahu/alain-de-benoist-kritik-der-menschenrechte-2024
+- http://gg6zxtreajiijztyy5g6bt5o6l3qu32nrg7eulyemlhxwwl6enk6ghad.onion/milahu/alain-de-benoist-kritik-der-menschenrechte-2024
+- http://git.dkforestseeaaq2dqz2uflmlsybvnq2irzn4ygyvu53oazyorednviid.onion/milahu/alain-de-benoist-kritik-der-menschenrechte-2024
+- http://it7otdanqu7ktntxzm427cba6i53w6wlanlh23v5i3siqmos47pzhvyd.onion/milahu/alain-de-benoist-kritik-der-menschenrechte-2024
+- http://gdatura24gtdy23lxd7ht3xzx6mi7mdlkabpvuefhrjn4t5jduviw5ad.onion/milahu/alain-de-benoist-kritik-der-menschenrechte-2024
 
 <!-- </mirrors-list> -->
 
