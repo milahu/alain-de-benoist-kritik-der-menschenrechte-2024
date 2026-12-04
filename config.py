@@ -1,6 +1,6 @@
 # TODO set config values
 
-num_pages = 0
+num_pages = 136
 
 # the cover pages are appended after the content pages
 # to preserve the page numbers of content pages
@@ -9,7 +9,9 @@ back_cover_page = num_pages + 2
 
 # spine and back cover are joined into one page
 spine_cover_page = back_cover_page
-spine_width_px = 0
+# $ identify 015-level-cover/spine.tiff
+# 015-level-cover/spine.tiff TIFF 252x5081 252x5081+0+0 8-bit sRGB 2.75159MiB 0.000u 0:00.000
+spine_width_px = 252
 
 # extra cover pages: dust jacket flaps
 front_flap_page = 0
@@ -31,18 +33,18 @@ max_scan_width_mm = 215.88
 max_scan_height_mm = 355.567
 
 # physical page size (before unbinding)
-page_width_mm = 0
-page_height_mm = 0
-pages_block_depth_mm = 0
+page_width_mm = 134
+page_height_mm = 215
+pages_block_depth_mm = 10.0
 
 # physical book size
-book_width_mm = page_width_mm + 0.5 # add 0.5 mm for the softcover glue binding
+book_width_mm = 135.5
 book_height_mm = page_height_mm
-book_depth_mm = pages_block_depth_mm + 0.6 # add 0.6 mm for the softcover front and back
+book_depth_mm = 10.8
 
 # physical page width after unbinding
 # unbinding removes a small strip (about 5 mm width) from the inside edge
-unbinded_page_width_mm = page_width_mm - 5 # 5 mm width was removed
+unbinded_page_width_mm = 130.5
 
 # TODO use 4 unbinded widths:
 # 1. top width of the first page
@@ -78,7 +80,7 @@ text_block_height_mm = 0
 # scan_top_edge = "inside"
 # scan_top_edge = "top"
 # scan_top_edge = "bottom"
-scan_top_edge = "inside"
+scan_top_edge = "top"
 
 # Less clearance than this makes the outside edge unreliable for detection.
 outside_edge_detection_min_margin_mm = 2.0
@@ -290,34 +292,59 @@ tessdata_base_url = "https://github.com/tesseract-ocr/tessdata_best/raw/main"
 # see also
 # https://isbndb.com/blog/book-metadata/
 
-# title = ""
-# subtitle = ""
-# author = ""
+title = "Kritik der Menschenrechte"
+subtitle = "Warum Universalismus und Globalisierung die Freiheit bedrohen"
+author = "Alain de Benoist"
 # introducer = ""
 # contributor = ""
-# translator = ""
+translator = "Silke Lührmann"
 # subject = "" # ?
-# # date = 2025
-# edition = 1
-# # extent = "123 pages"
+date = "2024-05-10"
+edition = 1
+extent = "132 pages"
 # pages = 123
-# publisher = ""
-# store_url = "https://www.amazon.de/dp/0000000000"
-# language = "de"  # German
+publisher = "JUNGE FREIHEIT Verlag GmbH & Co. KG"
+store_url = "https://www.amazon.de/dp/3929886839"
+language = "de"  # German
 # language = "en"  # English
-# isbn = 0000000000000 # book number
+isbn = 9783929886832
 # asin = ""
 # doi = ""
 # goodreads = 0 # goodreads.com book ID
 # cover_page = 999
 # cover_image = "055-merge-scans/999.tiff"
-# description = """
-# """
+
+description = """
+Die Rhetorik der Menschenrechte
+ist im Zeichen von gegenwärtigen Debatten
+um Politische Korrektheit, Genderfragen und Transsexualismus
+sowie um Masseneinwanderung und kulturelle Aneignung
+wieder verstärkt auf dem Vormarsch.
+Doch läßt die Menschenrechtsideologie
+sich mit der kulturellen Vielfalt unter einen Hut bringen,
+oder muß sie sie zerstören?
+
+Alle diese Fragen, mit denen sich der öffentliche Diskurs ausgiebig beschäftigt,
+münden letztlich in eine simple Entscheidung.
+
+Entweder bleibt man dabei, daß die Grundbegriffe der Menschenrechtslehre
+ihrer Entstehungsgeschichte zum Trotz
+wahrhaft universelle Begriffe sind.
+Dies gilt es nun zu beweisen.
+
+Oder aber man gibt den Gedanken der Universalität auf,
+was das gesamte Modell zum Einsturz bringt:
+Wenn der Begriff der Menschenrechte ein rein westlicher ist,
+kann kein Zweifel bestehen,
+daß seine globale Verallgemeinerung eine Einmischung von außen darstellt,
+eine andere Art der Bekehrung und Beherrschung,
+eine Fortsetzung also des kolonialen Syndroms.
+"""
 
 
 
-github_repo_owner = ""
-github_repo_name = ""
+github_repo_owner = "milahu"
+github_repo_name = "alain-de-benoist-kritik-der-menschenrechte-2024"
 
 # main webhoster: github pages
 canonical_url_base = f"https://{github_repo_owner}.github.io/{github_repo_name}/"
